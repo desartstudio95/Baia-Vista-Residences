@@ -1,0 +1,6 @@
+{
+  "name": "Baía Vista Residences",
+  "description": "Cinematic scroll-driven architectural journey through Baía Vista Residences, a luxury coastal condominium overlooking Maputo Bay, Mozambique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
